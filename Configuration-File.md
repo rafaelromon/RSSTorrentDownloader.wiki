@@ -1,0 +1,33 @@
+## Variables
+* **username**: String, username for transmission-server.
+* **password**: String, password for transmission-server.
+* **ip**: String, ip address of transmission-server.
+* **local_timezone**: String, your local timezone, see this [list of pytz time zones](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for valid timezones, I recommend using Etc/GMT+N.
+* **timer**: Number (default=300), seconds to wait between new releases checks.
+* **url**: String, base url of RSS feed.
+* **additional_argument**: String, additional argument for RSS feed, leave blank if there are not.
+* **log_file**: String, path to your log file, it's best to use absolute paths.
+* **torrents**: This structure stores the torrents you want, see the example for reference, all fields are composed of two variables:
+    * String, name of the torrent you want to check releases for.
+    * String (default=NA), Stores last time downloaded, write NA if it's the first time you download it.
+
+    _NOTE: the name of the torrent does not need to be exact as this script will download all releases that contain this String, but keep in mind that it will treat them as the same torrent, so its best to be specific._
+
+## Example config.json
+```
+{
+  "username": "username",
+  "password": "username",
+  "ip": "127.0.0.1",
+  "local_timezone": "CET",
+  "timer": "300",
+  "url": "http://www.url.com/rss.php?arg=",
+  "additional_argument": "all",
+  "log_file": "rsstorrentdownloader.log",
+  "torrents": {
+    "torrent1": "NA",
+    "torrent2": "NA",
+    "torrent3": "NA"
+  }
+}
+```
