@@ -2,7 +2,7 @@
 * **username**: String, username for transmission-server.
 * **password**: String, password for transmission-server.
 * **ip**: String, ip address of transmission-server.
-* **local_timezone**: String, your local timezone, see this [list of pytz time zones](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for valid timezones, I recommend using Etc/GMT+N.
+* **local_timezone**: String, your local timezone, see this [list of pytz time zones](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for valid timezones, I recommend using the Etc/GMT+N format.
 * **timer**: Integer (default=300), seconds to wait between new releases checks.
 * **log_file**: String, path to your log file, it's best to use absolute paths.
 * **log_size_limit**: Integer (default=5), size limit for log files in MB.
