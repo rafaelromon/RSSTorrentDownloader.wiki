@@ -4,12 +4,12 @@
 * **ip**: String, ip address of transmission-server.
 * **local_timezone**: String, your local timezone, see this [list of pytz time zones](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for valid timezones, I recommend using Etc/GMT+N.
 * **timer**: Integer (default=300), seconds to wait between new releases checks.
-* **additional_argument**: String (default=""), additional argument for RSS feed, leave blank if there are not.
 * **log_file**: String, path to your log file, it's best to use absolute paths.
 * **log_size_limit**: Integer (default=5), size limit for log files in MB.
 * **log_backups**: Integer (default=2), when a log file reaches its size limit it creates a backup file, this field specifies the maximun number of backups it can create.
 * **feeds**: This structure stores the feeds you want to check, see the example for reference, feeds follow this structure:
     * **url**: String, base url of RSS feed.
+    * **additional_argument**: String (default=""), additional argument for RSS feed, leave blank if there are not.
     * **torrents**: This structure stores the torrents you want, see the example for reference, all fields are composed of two variables:
         * String, name of the torrent you want to check releases for.
         * String (default=NA), Stores last time downloaded, write NA if it's the first time you download it.
