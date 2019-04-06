@@ -4,6 +4,7 @@
 * **ip**: String, ip address of transmission-server.
 * **local_timezone**: String, your local timezone, see this [list of pytz time zones](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for valid timezones, I recommend using the Etc/GMT+N format.
 * **timer**: Integer (default=300), seconds to wait between new releases checks.
+* **enable_logger**: Boolean (default=true), enables or disables the logger, recommended if you launch this command automatically at system startup.
 * **log_file**: String, path to your log file, it's best to use absolute paths.
 * **log_size_limit**: Integer (default=5), size limit for log files in MB.
 * **log_backups**: Integer (default=2), when a log file reaches its size limit it creates a backup file, this field specifies the maximun number of backups it can create.
@@ -24,6 +25,7 @@
   "ip": "127.0.0.1",
   "local_timezone": "CET",
   "timer": "300",
+  "enable_logger": true,
   "log_file": "rsstorrentdownloader.log",
   "log_size_limit": 5,
   "log_backups": 2,
